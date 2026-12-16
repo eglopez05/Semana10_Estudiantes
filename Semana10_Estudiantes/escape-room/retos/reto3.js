@@ -10,4 +10,6 @@ export async function cargarSeguro(tarea) {
   } catch (error) {
     return { ok: false, mensaje: error.message };
   }
-}
+}    
+
+
