@@ -7,9 +7,6 @@
 export async function pedirConLimite(url, ms) {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), ms);
-  
-
-
   try {
     const respuesta = await fetch(url, { signal: controller.signal });
     clearTimeout(timeoutId);
